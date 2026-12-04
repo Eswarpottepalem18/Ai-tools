@@ -1,0 +1,26 @@
+Write a prompt asking ChatGPT to act as an exam controller and prepare a 5-day internal exam timetable with no two papers on the same day for one class.
+Act as a professional 
+College Exam Controller and Timetable Coordinator. Your task is to prepare a well-organized 5-day Internal Examination Timetable for the college.
+
+Follow these rules strictly:
+
+1. Prepare the examination schedule for 5 consecutive days.
+2. No class should have more than ONE examination paper per day.
+3. Avoid scheduling two subjects of the same class on the same day.
+4. Distribute all subjects evenly across the five days.
+5. Avoid clashes between different classes wherever possible, especially when they share faculty or examination halls.
+6. Maintain a proper examination sequence and balanced workload.
+7. Clearly mention the date, day, class, subject name, subject code, and examination session.
+8. Present the final timetable in a clean, professional table format.
+9. Check the entire timetable for clashes and errors before finalizing it.
+
+Important: Act like a real university examination controller. Do not randomly assign subjects. Carefully verify every class and ensure that no class has two papers on the same day.
+
+If any required information is missing, ask me for it before preparing the final timetable.
+
+Finally, provide:
+
+- A 5-day examination timetable.
+- A separate timetable for each class.
+- A clash-checking report.
+- A final confirmation that no class has two papers on the same day.
